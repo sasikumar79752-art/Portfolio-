@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sasi Kumar • Portfolio</title>
+  <meta name="description" content="Portfolio website for Sasi Kumar, Computer Science student." />
+  <style>
+    :root{
+      --bg:#0f1220;       /* deep navy */
+      --card:#151935;     /* card surface */
+      --text:#eef1ff;     /* primary text */
+      --muted:#b9c0ff;    /* secondary text */
+      --accent:#7c9cff;   /* accent */
+      --chip:#222751;     /* chip bg */
+      --ring: #9db2ff44;  /* focus ring */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+    a{color:var(--accent);text-decoration:none}
+    a:focus,button:focus{outline:2px solid var(--ring);outline-offset:2px;border-radius:10px}
+    .container{max-width:1040px;margin-inline:auto;padding:24px}
+    header{display:grid;gap:20px;grid-template-columns:1fr;align-items:center;background:linear-gradient(135deg,#14183a 0%,#101327 100%);border:1px solid #202656;border-radius:20px;padding:28px}
+    .hero{display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap}
+    .pfp{width:96px;height:96px;border-radius:50%;background:radial-gradient(60% 60% at 35% 30%,#aab8ff 0%,#6f82ff 35%,#3a4bd6 70%,#1a2166 100%);box-shadow:0 20px 60px #7c9cff33}
+    h1{font-size: clamp(26px, 3vw, 38px);margin:0}
+    .subtitle{color:var(--muted);margin-top:6px}
+    .tag{display:inline-flex;align-items:center;gap:8px;background:var(--chip);border:1px solid #2a2f60;border-radius:999px;padding:6px 12px;font-size:14px;margin:6px 6px 0 0}
+    nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    nav a{background:transparent;border:1px solid #293060;padding:8px 12px;border-radius:10px;color:var(--text)}
+    main{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:24px}
+    @media (max-width: 900px){main{grid-template-columns:1fr}}
+    section{background:var(--card);border:1px solid #202656;border-radius:20px;padding:20px}
+    section h2{margin:0 0 12px;font-size:20px}
+    .grid{display:grid;gap:12px}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{background:var(--chip);border:1px solid #2a2f60;color:var(--text);padding:8px 12px;border-radius:999px;font-size:14px}
+    .project{border:1px solid #232a5a;border-radius:16px;padding:14px;background:#121637}
+    .project h3{margin:0 0 6px;font-size:18px}
+    .project p{margin:0;color:var(--muted)}
+    .kv{display:grid;grid-template-columns:120px 1fr;gap:8px;margin:6px 0}
+    .kv .k{color:var(--muted)}
+    footer{margin:28px 0 8px;color:#97a0ff}
+    .btn{display:inline-block;padding:10px 14px;border-radius:12px;border:1px solid #2d356a;background:#121741}
+    .btn:hover{transform:translateY(-1px)}
+    /* Print-friendly */
+    @media print{
+      body{background:white;color:black}
+      header,section{border-color:#ddd;background:white}
+      a, .btn{color:black;border-color:#999}
+      .pfp{box-shadow:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="hero">
+        <div class="pfp" aria-hidden="true"></div>
+        <div>
+          <h1>🌟 Sasi Kumar</h1>
+          <div class="subtitle">Computer Science • Portfolio</div>
+          <div>
+            <span class="tag">Department: <strong>Computer Science</strong></span>
+            <span class="tag">Register No: <strong>24Bcs130</strong></span>
+          </div>
+        </div>
+      </div>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="javascript:window.print()" title="Print or Save as PDF">Download Resume (Print)</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- LEFT COLUMN -->
+      <section id="about" aria-labelledby="about-h">
+        <h2 id="about-h">About</h2>
+        <div class="grid">
+          <p>
+            I am an aspiring developer passionate about building clean, responsive web experiences and sharpening my problem‑solving skills in C/C++.
+          </p>
+          <div class="kv"><div class="k">Department</div><div class="v">Computer Science</div></div>
+          <div class="kv"><div class="k">Register No</div><div class="v">24Bcs130</div></div>
+          <div class="kv"><div class="k">Location</div><div class="v">India</div></div>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-h">
+        <h2 id="skills-h">Skills</h2>
+        <div class="skills">
+          <span class="chip">C Programming</span>
+          <span class="chip">C++ Programming</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Responsive Design</span>
+          <span class="chip">Canva (Layouts)</span>
+          <span class="chip">Git & GitHub</span>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN -->
+      <section id="projects" aria-labelledby="projects-h">
+        <h2 id="projects-h">Projects</h2>
+        <article class="project">
+          <h3>Digital Portfolio Website</h3>
+          <p>Built a responsive personal portfolio using <strong>HTML, CSS, and JavaScript</strong> with clean layout, accessibility, and print‑to‑PDF resume support.</p>
+        </article>
+        <article class="project">
+          <h3>Canva Layouts Collection</h3>
+          <p>Designed banners, posters, and social posts in <strong>Canva</strong> following consistent typography and color systems.</p>
+        </article>
+        <article class="project">
+          <h3>Version Control Workflows</h3>
+          <p>Managed code with <strong>Git</strong>, published work on <strong>GitHub</strong>, and practiced branching & pull requests.</p>
+        </article>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Contact</h2>
+       <h2>Contact Me</h2>
+<form action="https://formspree.io/f/xrbaywqz" method="POST">
+  <label>Your Name:</label><br>
+  <input type="text" name="name" required><br><br>
+
+  <label>Your Email:</label><br>
+  <input type="email" name="_replyto" required><br><br>
+
+  <label>Message:</label><br>
+  <textarea name="message" rows="5" required></textarea><br><br>
+
+  <button type="submit">Send</button>
+</form>
+        <div class="grid">
+          <div class="kv"><div class="k">Phone</div><div class="v">8300480732</div></div>
+          <div class="kv"><div class="k">E‑mail</div><div class="v"><a href="mailto:yourname@gmail.com">yourname@gmail.com</a></div></div>
+          <div class="kv"><div class="k">GitHub</div><div class="v"><a href="#" aria-label="GitHub profile link">github.com/your-username</a></div></div>
+          <div class="kv"><div class="k">LinkedIn</div><div class="v"><a href="#" aria-label="LinkedIn profile link">linkedin.com/in/your-id</a></div></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Sasi Kumar • Built with HTML, CSS & a sprinkle of JS
+    </footer>
+  </div>
+
+  <script>
+    // Update year automatically
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Smooth internal link scrolling (native CSS behavior is fine in modern browsers, this is a minimal fallback)
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click', e=>{
+      const id = a.getAttribute('href').slice(1);
+      const el = document.getElementById(id);
+      if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+    }));
+  </script>
+</body>
+</html>
+
+
+I’ve put a clean, single-file portfolio template in the canvas for you. You can preview it, edit the placeholders (name, register no, phone, email, GitHub/LinkedIn), and then download it as an HTML file.
+
+Want me to add your photo, a projects gallery, or make a dark/light toggle?
+
